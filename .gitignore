@@ -1,0 +1,66 @@
+# Build Artifacts
+**/target/
+**/build/
+**/dist/
+**/out/
+*.class
+*.jar
+*.war
+*.ear
+
+# Node.js
+**/node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+.eslintcache
+.stylelintcache
+
+# IDE - IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# IDE - Eclipse
+.metadata/
+.recommenders/
+.plugins/
+.settings/
+.project
+.classpath
+*.pydevproject
+.factorypath
+
+# IDE - VS Code
+.vscode/
+*.code-workspace
+
+# OS Generated
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Database & Data
+data/
+*.db
+*.sql
+*.log
+*.tmp
+*.bak
+*.swp
+
+# Environment & Secrets
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+
+# Misc
+.mvn/
+!/.mvn/wrapper/maven-wrapper.jar
+coverage/
+test-results/
+*.ws
