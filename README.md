@@ -53,7 +53,7 @@ IECS Enterprise solves these challenges using:
 | **Data Collection (DC)**           | Captures demographic & financial data              |
 | **Eligibility Determination (ED)** | Rule engine for benefit eligibility                |
 | **Benefit Issuance (BI)**          | Processes and disburses benefits                   |
-| **Notification Service**           | Handles alerts, inbox, communication               |
+| **Notification Service**           | Handles alerts, communication               |
 
 ---
 
